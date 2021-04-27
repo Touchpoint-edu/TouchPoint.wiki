@@ -1,2 +1,2 @@
 Welcome to the TouchPoint wiki!
-Its Terry
+Its ~~Terry~~ no
